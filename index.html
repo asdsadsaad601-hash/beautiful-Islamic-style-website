@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nopeanettisivustontekeminen | Islamic Classroom</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f6f8f5;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(rgba(0, 70, 40, 0.85), rgba(0, 70, 40, 0.85)),
+        url("https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=1200&q=80");
+      background-size: cover;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin: 0;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.3em;
+      margin-top: 15px;
+      color: #e0e0e0;
+    }
+
+    nav {
+      background-color: #0c3b2e;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 12px 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #d4af37;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      color: #0c3b2e;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .about {
+      background-color: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .books {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .book {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.06);
+      transition: transform 0.3s;
+    }
+
+    .book:hover {
+      transform: translateY(-4px);
+    }
+
+    .book h3 {
+      color: #0c3b2e;
+      margin-bottom: 10px;
+    }
+
+    .book a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 16px;
+      background-color: #0c3b2e;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .book a:hover {
+      background-color: #d4af37;
+      color: #0c3b2e;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #0c3b2e;
+      color: #fff;
+      padding: 25px 0;
+      margin-top: 60px;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Our Islamic Classroom</h1>
+    <p>A place of knowledge, peace, and faith</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#books">Teachers' Books</a>
+  </nav>
+
+  <section id="home">
+    <h2>Assalamu Alaikum 🌙</h2>
+    <p>
+      Welcome to our online Islamic classroom, where we combine faith and education in a peaceful environment dedicated to learning and personal growth.
+      Our mission is to provide a space for teachers and students to connect through knowledge, guided by the light of the Qur’an and the teachings of the Prophet ﷺ.
+      Every lesson we share and every book we publish is a small step toward a community built on sincerity, kindness, and a love for learning.
+    </p>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Our Classroom</h2>
+    <p>
+      Our classroom was founded with the goal of creating a calm and inspiring environment where students of all ages can explore Islamic knowledge with understanding and respect.
+      We focus on core subjects such as Qur’anic studies, Hadith, Arabic language, and Islamic history — all taught by passionate teachers who dedicate their time to nurturing minds and hearts.
+    </p>
+    <p>
+      Our teachers write and share their own educational materials to help students learn in a structured yet engaging way. 
+      Each book is designed to make complex topics easier to understand, encouraging reflection and practice in daily life.
+      Through both traditional and modern approaches, we aim to guide our students on a path of faith, knowledge, and self-betterment.
+    </p>
+  </section>
+
+  <section id="books">
+    <h2>Teachers’ Books</h2>
+    <p style="text-align:center;">Here you will find books written by our teachers. We will continue to update this section with new materials soon, Insha’Allah.</p>
+
+    <div class="books">
+      <div class="book">
+        <h3>Qur’an Studies – Volume 1</h3>
+        <p>By Ustadh Abdullah</p>
+        <a href="books/quran_studies.pdf" target="_blank">📖 Open PDF</a>
+      </div>
+      <div class="book">
+        <h3>Islamic History Basics</h3>
+        <p>By Teacher Fatima</p>
+        <a href="books/islamic_history.pdf" target="_blank">📖 Open PDF</a>
+      </div>
+      <div class="book">
+        <h3>Understanding Hadith</h3>
+        <p>By Ustadh Ahmed</p>
+        <a href="books/hadith.pdf" target="_blank">📖 Open PDF</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Islamic Classroom | Built with 🤍 by Nopeanettisivustontekeminen</p>
+  </footer>
+</body>
+</html>
